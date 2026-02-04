@@ -8,7 +8,10 @@
       "WebFetch(domain:www.creativecorner.studio)",
       "WebFetch(domain:muz.li)",
       "Bash(npm install:*)",
-      "Bash(npm run build:*)"
+      "Bash(npm run build:*)",
+      "mcp__shadcn__get_project_registries",
+      "mcp__shadcn__search_items_in_registries",
+      "Bash(npx shadcn@latest init --yes)"
     ]
   }
 }

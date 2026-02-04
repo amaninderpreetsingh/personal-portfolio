@@ -1,6 +1,8 @@
+import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { ExternalLink, Github } from 'lucide-react'
 import { Container, Button } from '@/components/common'
+import { Skeleton } from '@/components/ui/skeleton'
 import { Project } from '@/types'
 
 interface ProjectHeroProps {
@@ -8,6 +10,18 @@ interface ProjectHeroProps {
 }
 
 export function ProjectHero({ project }: ProjectHeroProps) {
+  const [imageLoaded, setImageLoaded] = useState(false)
+  const [imageError, setImageError] = useState(false)
+
+  // Reset loading state when project changes
+  useEffect(() => {
+    setImageLoaded(false)
+    setImageError(false)
+  }, [project?.id])
+
+  const handleImageLoad = () => setImageLoaded(true)
+  const handleImageError = () => setImageError(true)
+
   if (!project) return null
 
   return (
@@ -86,18 +100,34 @@ export function ProjectHero({ project }: ProjectHeroProps) {
               )}
             </motion.div>
 
-            {/* Image */}
-            {project.image && (
+            {/* Image with Skeleton Loading */}
+            {project.image && !imageError && (
               <motion.div
                 initial={{ opacity: 0, scale: 0.95 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ duration: 0.5, delay: 0.5 }}
-                className="mt-12 rounded-xl overflow-hidden border border-(--color-border) shadow-2xl"
+                className="mt-12 rounded-xl overflow-hidden border border-(--color-border) shadow-2xl relative"
               >
+                {/* Skeleton shown while image is loading */}
+                {!imageLoaded && (
+                  <div className="absolute inset-0 z-10">
+                    <Skeleton className="w-full h-full min-h-[300px] bg-(--color-foreground)/10" />
+                    <div className="absolute inset-0 flex items-center justify-center">
+                      <div className="flex flex-col items-center gap-2 text-(--color-muted)">
+                        <div className="w-8 h-8 border-2 border-(--color-primary) border-t-transparent rounded-full animate-spin" />
+                        <span className="text-sm">Loading image...</span>
+                      </div>
+                    </div>
+                  </div>
+                )}
                 <img
                   src={project.image}
                   alt={project.title}
-                  className="w-full h-auto"
+                  className={`w-full h-auto transition-opacity duration-300 ${
+                    imageLoaded ? 'opacity-100' : 'opacity-0'
+                  }`}
+                  onLoad={handleImageLoad}
+                  onError={handleImageError}
                 />
               </motion.div>
             )}
