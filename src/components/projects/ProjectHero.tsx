@@ -1,5 +1,5 @@
 import { motion, AnimatePresence } from 'framer-motion'
-import { ExternalLink, Github, ArrowLeft } from 'lucide-react'
+import { ExternalLink, Github } from 'lucide-react'
 import { Container, Button } from '@/components/common'
 import { Project } from '@/types'
 

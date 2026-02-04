@@ -1,5 +1,5 @@
 import { motion, AnimatePresence } from 'framer-motion'
-import { NavLink, useLocation, useNavigate } from 'react-router-dom'
+import { useLocation, useNavigate } from 'react-router-dom'
 import { X } from 'lucide-react'
 import { navItems } from './Navigation'
 
