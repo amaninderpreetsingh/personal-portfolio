@@ -1,3 +1,3 @@
 export * from './Hero'
-export * from './BentoSection'
+export * from './TimelineSection'
 export * from './Contact'

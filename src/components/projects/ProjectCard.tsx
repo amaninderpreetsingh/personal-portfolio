@@ -1,0 +1,133 @@
+import { motion } from 'framer-motion'
+import { ExternalLink, Github, ArrowUpRight } from 'lucide-react'
+import { Project } from '@/types'
+import { cn } from '@/utils/cn'
+import { projectCategories } from '@/config'
+
+interface ProjectCardProps {
+  project: Project
+  isSelected: boolean
+  onClick: () => void
+  delay?: number
+}
+
+export function ProjectCard({ project, isSelected, onClick, delay = 0 }: ProjectCardProps) {
+  const categoryLabel = projectCategories.find((c) => c.value === project.category)?.label || 'Other'
+
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 20 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.4, delay }}
+      whileHover={{ y: -4 }}
+      onClick={onClick}
+      className={cn(
+        'group relative flex flex-col p-5 rounded-xl border cursor-pointer transition-all duration-300 h-full',
+        isSelected
+          ? 'border-(--color-primary) bg-(--color-primary)/5 shadow-lg shadow-(--color-primary)/10'
+          : 'border-(--color-border) hover:border-(--color-primary)/50 hover:shadow-md'
+      )}
+    >
+      {/* Category Badge */}
+      <span className="absolute top-4 right-4 px-2 py-0.5 text-xs font-medium rounded-full bg-(--color-foreground)/10 text-(--color-muted)">
+        {categoryLabel}
+      </span>
+
+      {/* Selected Indicator */}
+      {isSelected && (
+        <motion.span
+          initial={{ opacity: 0, scale: 0.9 }}
+          animate={{ opacity: 1, scale: 1 }}
+          className="absolute top-4 left-4 px-2 py-0.5 text-xs font-medium rounded-full bg-(--color-primary) text-white"
+        >
+          Selected
+        </motion.span>
+      )}
+
+      {/* Project Image (if exists) */}
+      {project.image && (
+        <div className="mb-4 rounded-lg overflow-hidden border border-(--color-border) -mx-1">
+          <img
+            src={project.image}
+            alt={project.title}
+            className="w-full h-32 object-cover group-hover:scale-105 transition-transform duration-300"
+          />
+        </div>
+      )}
+
+      {/* Title */}
+      <h3
+        className={cn(
+          'text-lg font-semibold mb-2 pr-20 transition-colors',
+          isSelected ? 'text-(--color-primary)' : 'group-hover:text-(--color-primary)'
+        )}
+      >
+        {project.title}
+      </h3>
+
+      {/* Description */}
+      <p className="text-sm text-(--color-muted) line-clamp-2 mb-4 flex-grow">
+        {project.description}
+      </p>
+
+      {/* Technologies */}
+      <div className="flex flex-wrap gap-1.5 mb-4">
+        {project.technologies.slice(0, 3).map((tech) => (
+          <span
+            key={tech}
+            className="text-xs px-2 py-0.5 rounded-full bg-(--color-primary)/10 text-(--color-primary)"
+          >
+            {tech}
+          </span>
+        ))}
+        {project.technologies.length > 3 && (
+          <span className="text-xs px-2 py-0.5 rounded-full bg-(--color-foreground)/10 text-(--color-muted)">
+            +{project.technologies.length - 3}
+          </span>
+        )}
+      </div>
+
+      {/* Action Links */}
+      <div className="flex items-center gap-3 pt-3 border-t border-(--color-border)">
+        {project.githubUrl && (
+          <a
+            href={project.githubUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={(e) => e.stopPropagation()}
+            className="flex items-center gap-1.5 text-xs text-(--color-muted) hover:text-(--color-primary) transition-colors"
+          >
+            <Github className="w-3.5 h-3.5" />
+            Code
+          </a>
+        )}
+        {project.liveUrl && (
+          <a
+            href={project.liveUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={(e) => e.stopPropagation()}
+            className="flex items-center gap-1.5 text-xs text-(--color-muted) hover:text-(--color-primary) transition-colors"
+          >
+            <ExternalLink className="w-3.5 h-3.5" />
+            Demo
+          </a>
+        )}
+
+        {/* View Details Arrow */}
+        <motion.div
+          whileHover={{ scale: 1.1 }}
+          className={cn(
+            'ml-auto p-1.5 rounded-full transition-colors',
+            isSelected
+              ? 'bg-(--color-primary) text-white'
+              : 'bg-(--color-foreground)/10 group-hover:bg-(--color-primary)/20 group-hover:text-(--color-primary)'
+          )}
+        >
+          <ArrowUpRight className="w-4 h-4" />
+        </motion.div>
+      </div>
+    </motion.div>
+  )
+}

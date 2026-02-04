@@ -1,3 +1,5 @@
 export { ProjectHero } from './ProjectHero'
 export { ProjectRow } from './ProjectRow'
-export { ProjectTable } from './ProjectTable'
+export { ProjectCard } from './ProjectCard'
+export { ProjectFilters } from './ProjectFilters'
+export { ProjectGrid } from './ProjectGrid'

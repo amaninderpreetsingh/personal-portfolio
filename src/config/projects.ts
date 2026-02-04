@@ -33,6 +33,7 @@ export const projects: Project[] = [
     longDescription:
       'A fully responsive portfolio website showcasing my work and skills. Built with React 18, TypeScript, and Tailwind CSS v4. Features include animated floating particles background that reacts to mouse movement, smooth page transitions with Framer Motion, a modern Bento grid layout for the about section, and full dark/light mode support with system preference detection.',
     technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
+    category: 'web',
     githubUrl: 'https://github.com/amaninderpreetsingh/personal-portfolio',
     featured: true,
   },
@@ -44,6 +45,7 @@ export const projects: Project[] = [
     longDescription:
       'Senior Design Project at UC Davis. Built an autonomous vehicle capable of following a white line track using computer vision. The system uses a custom-designed 2D camera setup and PCB for real-time image processing. Implemented blob detection algorithms combined with a proportional-integral (PI) controller to manage steering angle and motor speed, enabling smooth autonomous navigation.',
     technologies: ['Python', 'Computer Vision', 'PCB Design', 'Embedded Systems'],
+    category: 'embedded',
     featured: true,
   },
   {
@@ -54,6 +56,7 @@ export const projects: Project[] = [
     longDescription:
       'Hackathon project that won recognition for innovation. Built a web platform where scientists can upload chemical compound data and receive machine learning-powered predictions for the likelihood of molecules binding to their biological targets. The ML model was trained on existing pharmaceutical data and hosted through Flask on Google App Engine. Frontend built with Bootstrap for a clean, accessible interface.',
     technologies: ['Python', 'Machine Learning', 'Flask', 'Google App Engine'],
+    category: 'ml-ai',
     featured: true,
   },
 

@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import { PageTransition } from '@/components/animations'
-import { ProjectHero, ProjectTable } from '@/components/projects'
+import { ProjectHero, ProjectGrid } from '@/components/projects'
 import { projects } from '@/config/projects'
 import { Project } from '@/types'
 
@@ -27,8 +27,8 @@ export function ProjectsPage() {
       {/* Hero section with selected project */}
       <ProjectHero project={selectedProject} />
 
-      {/* Table of all projects */}
-      <ProjectTable
+      {/* Grid of all projects with filters */}
+      <ProjectGrid
         projects={projects}
         selectedId={selectedProject?.id}
         onSelect={handleSelect}
