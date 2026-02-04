@@ -1,6 +1,6 @@
 import { ThemeProvider } from '@/context/ThemeContext'
 import { Header, Footer } from '@/components/layout'
-import { Hero, About } from '@/components/sections'
+import { Hero, About, Skills } from '@/components/sections'
 
 function App() {
   return (
@@ -11,6 +11,7 @@ function App() {
         <main>
           <Hero />
           <About />
+          <Skills />
         </main>
 
         <Footer />
