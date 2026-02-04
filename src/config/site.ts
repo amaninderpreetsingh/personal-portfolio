@@ -1,11 +1,11 @@
 export const siteConfig = {
-  name: 'Your Name',
-  title: 'Full-Stack Developer',
-  tagline: 'Building digital experiences that matter',
-  email: 'your.email@example.com',
-  resumePath: '/resume.pdf',
+  name: 'Aman Inderpreetsingh',
+  title: 'Software Engineer at Amazon',
+  tagline: 'Building scalable cloud solutions and automation systems',
+  email: 'singh.aman1@yahoo.com',
+  resumePath: '/AmanResume.pdf',
   about: [
-    'I am a passionate full-stack developer with expertise in building modern web applications. I love turning complex problems into simple, beautiful, and intuitive solutions.',
-    'With experience in React, TypeScript, Node.js, and cloud technologies, I create performant and scalable applications that deliver exceptional user experiences.',
+    'I am a Software Engineer at Amazon with 5+ years of experience building enterprise-grade applications. I specialize in AWS cloud services, automation systems, and full-stack development with TypeScript, React, and Python.',
+    'At Amazon, I have delivered 5 major projects including end-to-end automation solutions, data pipelines, and security compliance systems. Previously at Flexport and Ridgeline, I built fintech platforms and logistics tools. I hold a B.S. in Computer Engineering from UC Davis.',
   ],
 }
