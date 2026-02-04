@@ -1,1 +1,1 @@
-export * from './FloatingParticles'
+export * from './Scene3D'

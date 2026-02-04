@@ -1,11 +1,12 @@
-import { Hero, TimelineSection, Contact } from '@/components/sections'
+import { Hero, AboutSection, SkillsSection, Contact } from '@/components/sections'
 import { PageTransition } from '@/components/animations'
 
 export function HomePage() {
   return (
     <PageTransition>
       <Hero />
-      <TimelineSection />
+      <AboutSection />
+      <SkillsSection />
       <Contact />
     </PageTransition>
   )

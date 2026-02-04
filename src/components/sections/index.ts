@@ -1,3 +1,4 @@
 export * from './Hero'
-export * from './TimelineSection'
+export * from './AboutSection'
+export * from './SkillsSection'
 export * from './Contact'
