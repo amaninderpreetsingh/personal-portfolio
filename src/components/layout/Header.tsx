@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react'
+import { Link } from 'react-router-dom'
 import { Menu } from 'lucide-react'
 import { Container } from '@/components/common'
 import { ThemeToggle } from '@/components/common'
@@ -33,10 +34,10 @@ export function Header() {
         <Container>
           <div className="flex items-center justify-between h-16">
             {/* Logo */}
-            <a href="#" className="text-xl font-bold">
+            <Link to="/" className="text-xl font-bold">
               {siteConfig.name.split(' ')[0]}
               <span className="text-(--color-primary)">.</span>
-            </a>
+            </Link>
 
             {/* Desktop Navigation */}
             <Navigation />

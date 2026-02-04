@@ -1,19 +1,27 @@
+import { Routes, Route, useLocation } from 'react-router-dom'
+import { AnimatePresence } from 'framer-motion'
 import { ThemeProvider } from '@/context/ThemeContext'
 import { Header, Footer } from '@/components/layout'
-import { Hero, About, Skills, Projects, Contact } from '@/components/sections'
+import { FloatingParticles } from '@/components/background'
+import { HomePage } from '@/pages'
 
 function App() {
+  const location = useLocation()
+
   return (
     <ThemeProvider>
-      <div className="min-h-screen bg-(--color-background) text-(--color-foreground)">
+      <div className="min-h-screen bg-(--color-background) text-(--color-foreground) relative">
+        {/* Global floating particles background */}
+        <FloatingParticles />
+
         <Header />
 
         <main>
-          <Hero />
-          <About />
-          <Skills />
-          <Projects />
-          <Contact />
+          <AnimatePresence mode="wait">
+            <Routes location={location} key={location.pathname}>
+              <Route path="/" element={<HomePage />} />
+            </Routes>
+          </AnimatePresence>
         </main>
 
         <Footer />

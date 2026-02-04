@@ -1,4 +1,5 @@
 import { motion, AnimatePresence } from 'framer-motion'
+import { NavLink, useLocation, useNavigate } from 'react-router-dom'
 import { X } from 'lucide-react'
 import { navItems } from './Navigation'
 
@@ -8,6 +9,24 @@ interface MobileMenuProps {
 }
 
 export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
+  const location = useLocation()
+  const navigate = useNavigate()
+
+  const handleClick = (href: string, isRoute?: boolean) => {
+    if (isRoute) {
+      navigate(href)
+    } else {
+      const hash = href.replace('/', '')
+      if (location.pathname === '/') {
+        const element = document.querySelector(hash)
+        element?.scrollIntoView({ behavior: 'smooth' })
+      } else {
+        navigate(href)
+      }
+    }
+    onClose()
+  }
+
   return (
     <AnimatePresence>
       {isOpen && (
@@ -41,14 +60,13 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
 
             <nav className="flex flex-col px-6 gap-2">
               {navItems.map((item) => (
-                <a
+                <button
                   key={item.href}
-                  href={item.href}
-                  onClick={onClose}
-                  className="py-3 text-lg font-medium text-(--color-muted) hover:text-(--color-foreground) transition-colors"
+                  onClick={() => handleClick(item.href, item.isRoute)}
+                  className="py-3 text-lg font-medium text-(--color-muted) hover:text-(--color-foreground) transition-colors text-left"
                 >
                   {item.label}
-                </a>
+                </button>
               ))}
             </nav>
           </motion.div>
