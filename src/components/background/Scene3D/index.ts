@@ -1,6 +1,1 @@
 export { Scene3DCanvas } from './Scene3DCanvas'
-export { Scene3DContent } from './Scene3DContent'
-export { SceneLighting } from './SceneLighting'
-export { CubeNode } from './CubeNode'
-export { ParticleGrid } from './ParticleGrid'
-export { CameraController } from './CameraController'
