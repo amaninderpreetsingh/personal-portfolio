@@ -3,7 +3,7 @@ import { AnimatePresence } from 'framer-motion'
 import { ThemeProvider } from '@/context/ThemeContext'
 import { Header, Footer } from '@/components/layout'
 import { FloatingParticles } from '@/components/background'
-import { HomePage } from '@/pages'
+import { HomePage, ProjectsPage } from '@/pages'
 
 function App() {
   const location = useLocation()
@@ -20,6 +20,7 @@ function App() {
           <AnimatePresence mode="wait">
             <Routes location={location} key={location.pathname}>
               <Route path="/" element={<HomePage />} />
+              <Route path="/projects" element={<ProjectsPage />} />
             </Routes>
           </AnimatePresence>
         </main>
