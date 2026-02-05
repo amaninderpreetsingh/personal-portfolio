@@ -3,7 +3,7 @@ import { SocialLink } from '@/types'
 export const socialLinks: SocialLink[] = [
   {
     platform: 'github',
-    url: 'https://github.com/yourusername', // TODO: Update with your GitHub username
+    url: 'https://github.com/amaninderpreetsingh', // TODO: Update with your GitHub username
     label: 'GitHub',
   },
   {

@@ -23,7 +23,7 @@ export function Contact() {
 
         <div className="max-w-2xl mx-auto text-center">
           <FadeIn delay={0.1}>
-            <p className="text-lg text-(--color-muted) mb-8">
+            <p className="text-lg text-(--color-muted-foreground) mb-8">
               Whether you have a question, want to discuss a project, or just want to say hi,
               feel free to reach out. I'll do my best to get back to you!
             </p>
@@ -50,7 +50,7 @@ export function Contact() {
                     href={link.url}
                     target={link.platform !== 'email' ? '_blank' : undefined}
                     rel={link.platform !== 'email' ? 'noopener noreferrer' : undefined}
-                    className="p-3 rounded-full border border-(--color-border) text-(--color-muted) hover:text-(--color-primary) hover:border-(--color-primary) transition-colors"
+                    className="p-3 rounded-full border border-(--color-border) text-(--color-muted-foreground) hover:text-(--color-primary) hover:border-(--color-primary) transition-colors"
                     aria-label={link.label}
                   >
                     <Icon className="w-6 h-6" />
@@ -61,7 +61,7 @@ export function Contact() {
           </FadeIn>
 
           <FadeIn delay={0.4}>
-            <p className="mt-8 text-sm text-(--color-muted)">
+            <p className="mt-8 text-sm text-(--color-muted-foreground)">
               {siteConfig.email}
             </p>
           </FadeIn>

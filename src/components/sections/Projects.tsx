@@ -35,7 +35,7 @@ export function Projects() {
                 <h3 className="text-xl font-semibold mb-2">{project.title}</h3>
 
                 {/* Description */}
-                <p className="text-(--color-muted) mb-4 flex-grow">
+                <p className="text-(--color-muted-foreground) mb-4 flex-grow">
                   {project.description}
                 </p>
 
@@ -81,10 +81,10 @@ export function Projects() {
 
         {/* Note for adding more projects */}
         <FadeIn delay={0.3}>
-          <p className="text-center text-(--color-muted) mt-12 text-sm">
+          <p className="text-center text-(--color-muted-foreground) mt-12 text-sm">
             More projects coming soon! Check out my{' '}
             <a
-              href="https://github.com/yourusername"
+              href="https://github.com/amaninderpreetsingh"
               target="_blank"
               rel="noopener noreferrer"
               className="text-(--color-primary) hover:underline"

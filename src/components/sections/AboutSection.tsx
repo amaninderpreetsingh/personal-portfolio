@@ -44,7 +44,7 @@ export function AboutSection() {
               {siteConfig.about.map((paragraph, index) => (
                 <p
                   key={index}
-                  className="text-lg text-(--color-muted) leading-relaxed"
+                  className="text-lg text-(--color-muted-foreground) leading-relaxed"
                 >
                   {paragraph}
                 </p>
@@ -66,7 +66,7 @@ export function AboutSection() {
                     <div className="text-2xl font-bold text-(--color-foreground) mb-1">
                       {stat.value}
                     </div>
-                    <div className="text-sm text-(--color-muted)">{stat.label}</div>
+                    <div className="text-sm text-(--color-muted-foreground)">{stat.label}</div>
                   </div>
                 )
               })}

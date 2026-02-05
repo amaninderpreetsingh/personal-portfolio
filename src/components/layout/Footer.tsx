@@ -16,7 +16,7 @@ export function Footer() {
     <footer className="border-t border-(--color-border) py-8">
       <Container>
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
-          <p className="text-(--color-muted) text-sm">
+          <p className="text-(--color-muted-foreground) text-sm">
             &copy; {currentYear} {siteConfig.name}. All rights reserved.
           </p>
 
@@ -29,7 +29,7 @@ export function Footer() {
                   href={link.url}
                   target={link.platform !== 'email' ? '_blank' : undefined}
                   rel={link.platform !== 'email' ? 'noopener noreferrer' : undefined}
-                  className="text-(--color-muted) hover:text-(--color-foreground) transition-colors"
+                  className="text-(--color-muted-foreground) hover:text-(--color-foreground) transition-colors"
                   aria-label={link.label}
                 >
                   <Icon className="w-5 h-5" />

@@ -42,7 +42,7 @@ export function Navigation({ className }: NavigationProps) {
                 'transition-colors font-medium',
                 isActive
                   ? 'text-(--color-primary)'
-                  : 'text-(--color-muted) hover:text-(--color-foreground)'
+                  : 'text-(--color-muted-foreground) hover:text-(--color-foreground)'
               )
             }
           >
@@ -53,7 +53,7 @@ export function Navigation({ className }: NavigationProps) {
             key={item.href}
             href={item.href}
             onClick={(e) => handleHashClick(e, item.href)}
-            className="text-(--color-muted) hover:text-(--color-foreground) transition-colors font-medium"
+            className="text-(--color-muted-foreground) hover:text-(--color-foreground) transition-colors font-medium"
           >
             {item.label}
           </a>

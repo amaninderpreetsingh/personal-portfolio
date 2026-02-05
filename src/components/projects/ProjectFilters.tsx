@@ -1,13 +1,14 @@
 import { motion } from 'framer-motion'
-import { Filter, X } from 'lucide-react'
+import { X } from 'lucide-react'
 import { ProjectCategory } from '@/types'
-import { projectCategories } from '@/config'
+import { Dropdown } from '@/components/ui/Dropdown'
 
 interface ProjectFiltersProps {
   categoryFilter: ProjectCategory | 'all'
   techFilter: string | 'all'
   onCategoryChange: (category: ProjectCategory | 'all') => void
   onTechChange: (tech: string | 'all') => void
+  availableCategories: { value: string; label: string }[]
   availableTechs: string[]
 }
 
@@ -16,6 +17,7 @@ export function ProjectFilters({
   techFilter,
   onCategoryChange,
   onTechChange,
+  availableCategories,
   availableTechs,
 }: ProjectFiltersProps) {
   const hasActiveFilters = categoryFilter !== 'all' || techFilter !== 'all'
@@ -25,58 +27,54 @@ export function ProjectFilters({
     onTechChange('all')
   }
 
+  // Convert techs to dropdown options
+  const techOptions = [
+    { value: 'all', label: 'All Technologies' },
+    ...availableTechs.map(tech => ({ value: tech, label: tech }))
+  ]
+
   return (
     <motion.div
       initial={{ opacity: 0, y: -10 }}
       animate={{ opacity: 1, y: 0 }}
-      className="flex flex-col sm:flex-row gap-3 sm:items-center mb-8"
+      className="flex flex-col sm:flex-row gap-4 mb-8"
     >
-      <div className="flex items-center gap-2 text-(--color-muted)">
-        <Filter className="w-4 h-4" />
-        <span className="text-sm font-medium">Filters:</span>
-      </div>
-
-      <div className="flex flex-wrap gap-3">
+      <div className="flex-1 grid grid-cols-1 sm:grid-cols-2 gap-4">
         {/* Category Filter */}
-        <select
+        <Dropdown
+          options={availableCategories}
           value={categoryFilter}
-          onChange={(e) => onCategoryChange(e.target.value as ProjectCategory | 'all')}
-          className="px-3 py-2 text-sm rounded-lg border border-(--color-border) bg-(--color-background) text-(--color-foreground) focus:outline-none focus:ring-2 focus:ring-(--color-primary)/50 focus:border-(--color-primary) transition-colors cursor-pointer"
-        >
-          {projectCategories.map((cat) => (
-            <option key={cat.value} value={cat.value}>
-              {cat.label}
-            </option>
-          ))}
-        </select>
+          onChange={(val) => onCategoryChange(val as ProjectCategory | 'all')}
+          placeholder="Select Category"
+          className="w-full"
+        />
 
         {/* Technology Filter */}
-        <select
+        <Dropdown
+          options={techOptions}
           value={techFilter}
-          onChange={(e) => onTechChange(e.target.value)}
-          className="px-3 py-2 text-sm rounded-lg border border-(--color-border) bg-(--color-background) text-(--color-foreground) focus:outline-none focus:ring-2 focus:ring-(--color-primary)/50 focus:border-(--color-primary) transition-colors cursor-pointer"
-        >
-          <option value="all">All Technologies</option>
-          {availableTechs.map((tech) => (
-            <option key={tech} value={tech}>
-              {tech}
-            </option>
-          ))}
-        </select>
+          onChange={(val) => onTechChange(val)}
+          placeholder="Select Technology"
+          className="w-full"
+        />
+      </div>
 
-        {/* Clear Filters Button */}
-        {hasActiveFilters && (
+      {/* Clear Filters Button */}
+      {hasActiveFilters && (
+        <div className="flex items-start pt-[1px]">
           <motion.button
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
             onClick={handleClearFilters}
-            className="flex items-center gap-1.5 px-3 py-2 text-sm rounded-lg border border-(--color-border) bg-(--color-foreground)/5 text-(--color-muted) hover:text-(--color-foreground) hover:border-(--color-primary)/50 transition-colors"
+            className="h-[42px] px-4 flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 text-(--color-muted-foreground) hover:text-(--color-foreground) hover:bg-white/10 hover:border-white/20 transition-all font-medium text-sm whitespace-nowrap"
           >
-            <X className="w-3.5 h-3.5" />
-            Clear
+            <X className="w-4 h-4" />
+            Clear Filters
           </motion.button>
-        )}
-      </div>
+        </div>
+      )}
     </motion.div>
   )
 }

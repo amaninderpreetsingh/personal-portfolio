@@ -8,42 +8,28 @@ interface ProjectCardProps {
   project: Project
   isSelected: boolean
   onClick: () => void
-  delay?: number
 }
 
-export function ProjectCard({ project, isSelected, onClick, delay = 0 }: ProjectCardProps) {
+export function ProjectCard({ project, isSelected, onClick }: ProjectCardProps) {
   const categoryLabel = projectCategories.find((c) => c.value === project.category)?.label || 'Other'
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: 20 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true }}
-      transition={{ duration: 0.4, delay }}
       whileHover={{ y: -4 }}
       onClick={onClick}
       className={cn(
-        'group relative flex flex-col p-5 rounded-xl border cursor-pointer transition-all duration-300 h-full',
+        'group relative flex flex-col p-5 rounded-xl border cursor-pointer transition-all duration-300 h-full bg-card/50 backdrop-blur-sm',
         isSelected
           ? 'border-(--color-primary) bg-(--color-primary)/5 shadow-lg shadow-(--color-primary)/10'
           : 'border-(--color-border) hover:border-(--color-primary)/50 hover:shadow-md'
       )}
     >
       {/* Category Badge */}
-      <span className="absolute top-4 right-4 px-2 py-0.5 text-xs font-medium rounded-full bg-(--color-foreground)/10 text-(--color-muted)">
+      <span className="absolute top-4 right-4 px-2 py-0.5 text-xs font-medium rounded-full bg-(--color-foreground)/10 text-(--color-muted-foreground)">
         {categoryLabel}
       </span>
 
-      {/* Selected Indicator */}
-      {isSelected && (
-        <motion.span
-          initial={{ opacity: 0, scale: 0.9 }}
-          animate={{ opacity: 1, scale: 1 }}
-          className="absolute top-4 left-4 px-2 py-0.5 text-xs font-medium rounded-full bg-(--color-primary) text-white"
-        >
-          Selected
-        </motion.span>
-      )}
+
 
       {/* Project Image (if exists) */}
       {project.image && (
@@ -67,7 +53,7 @@ export function ProjectCard({ project, isSelected, onClick, delay = 0 }: Project
       </h3>
 
       {/* Description */}
-      <p className="text-sm text-(--color-muted) line-clamp-2 mb-4 flex-grow">
+      <p className="text-sm text-(--color-muted-foreground) line-clamp-2 mb-4 flex-grow">
         {project.description}
       </p>
 
@@ -82,7 +68,7 @@ export function ProjectCard({ project, isSelected, onClick, delay = 0 }: Project
           </span>
         ))}
         {project.technologies.length > 3 && (
-          <span className="text-xs px-2 py-0.5 rounded-full bg-(--color-foreground)/10 text-(--color-muted)">
+          <span className="text-xs px-2 py-0.5 rounded-full bg-(--color-foreground)/10 text-(--color-muted-foreground)">
             +{project.technologies.length - 3}
           </span>
         )}
@@ -96,7 +82,7 @@ export function ProjectCard({ project, isSelected, onClick, delay = 0 }: Project
             target="_blank"
             rel="noopener noreferrer"
             onClick={(e) => e.stopPropagation()}
-            className="flex items-center gap-1.5 text-xs text-(--color-muted) hover:text-(--color-primary) transition-colors"
+            className="flex items-center gap-1.5 text-xs text-(--color-muted-foreground) hover:text-(--color-primary) transition-colors"
           >
             <Github className="w-3.5 h-3.5" />
             Code
@@ -108,7 +94,7 @@ export function ProjectCard({ project, isSelected, onClick, delay = 0 }: Project
             target="_blank"
             rel="noopener noreferrer"
             onClick={(e) => e.stopPropagation()}
-            className="flex items-center gap-1.5 text-xs text-(--color-muted) hover:text-(--color-primary) transition-colors"
+            className="flex items-center gap-1.5 text-xs text-(--color-muted-foreground) hover:text-(--color-primary) transition-colors"
           >
             <ExternalLink className="w-3.5 h-3.5" />
             Demo

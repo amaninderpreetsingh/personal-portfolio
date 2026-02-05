@@ -35,7 +35,7 @@ export function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="text-3xl sm:text-4xl lg:text-5xl font-bold text-(--color-muted) mb-6"
+            className="text-3xl sm:text-4xl lg:text-5xl font-bold text-(--color-foreground)/80 mb-6 text-balance"
           >
             {siteConfig.title}
           </motion.h2>
@@ -45,10 +45,11 @@ export function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.3 }}
-            className="text-lg sm:text-xl text-(--color-muted) max-w-2xl mx-auto mb-10"
+            className="text-lg sm:text-xl text-(--color-foreground)/60 max-w-2xl mx-auto mb-10 text-balance"
           >
             {siteConfig.tagline}
           </motion.p>
+
 
           {/* CTA Buttons */}
           <motion.div
@@ -83,15 +84,19 @@ export function Hero() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 0.5, delay: 0.8 }}
-          className="absolute bottom-8 left-1/2 -translate-x-1/2"
+          className="absolute bottom-12 left-1/2 -translate-x-1/2"
         >
           <motion.a
             href="#about"
-            animate={{ y: [0, 8, 0] }}
-            transition={{ duration: 1.5, repeat: Infinity }}
-            className="text-(--color-muted) hover:text-(--color-foreground) transition-colors"
+            onClick={(e) => {
+              e.preventDefault()
+              document.querySelector('#about')?.scrollIntoView({ behavior: 'smooth' })
+            }}
+            animate={{ y: [0, 12, 0] }}
+            transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
+            className="cursor-pointer text-(--color-foreground)/50 hover:text-(--color-primary) transition-colors p-2 block"
           >
-            <ArrowDown className="w-6 h-6" />
+            <ArrowDown className="w-8 h-8 sm:w-10 sm:h-10" />
           </motion.a>
         </motion.div>
       </Container>

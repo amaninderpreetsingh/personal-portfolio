@@ -4,12 +4,15 @@ import { ThemeProvider } from '@/context/ThemeContext'
 import { Header, Footer } from '@/components/layout'
 import { HomePage, ProjectsPage } from '@/pages'
 
+import { FluidBackground } from '@/components/ui/FluidBackground'
+
 function App() {
   const location = useLocation()
 
   return (
     <ThemeProvider>
-      <div className="min-h-screen bg-(--color-background) text-(--color-foreground) relative">
+      <div className="min-h-screen text-(--color-foreground) relative overflow-hidden">
+        <FluidBackground />
         <Header />
 
         <main>

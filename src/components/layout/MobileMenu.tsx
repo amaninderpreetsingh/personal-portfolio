@@ -63,7 +63,7 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
                 <button
                   key={item.href}
                   onClick={() => handleClick(item.href, item.isRoute)}
-                  className="py-3 text-lg font-medium text-(--color-muted) hover:text-(--color-foreground) transition-colors text-left"
+                  className="py-3 text-lg font-medium text-(--color-muted-foreground) hover:text-(--color-foreground) transition-colors text-left"
                 >
                   {item.label}
                 </button>

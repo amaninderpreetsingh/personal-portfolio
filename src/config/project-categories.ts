@@ -9,6 +9,5 @@ export const projectCategories: CategoryOption[] = [
   { value: 'all', label: 'All Categories' },
   { value: 'web', label: 'Web Development' },
   { value: 'ml-ai', label: 'ML / AI' },
-  { value: 'embedded', label: 'Embedded Systems' },
-  { value: 'other', label: 'Other' },
+  { value: 'embedded', label: 'Embedded Systems' }
 ]

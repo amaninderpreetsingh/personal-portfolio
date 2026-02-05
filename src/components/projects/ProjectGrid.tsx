@@ -2,8 +2,10 @@ import { useState, useMemo } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Container, SectionHeading } from '@/components/common'
 import { Project, ProjectCategory } from '@/types'
+import { projectCategories } from '@/config'
 import { ProjectFilters } from './ProjectFilters'
 import { ProjectCard } from './ProjectCard'
+import { ScrollReveal } from '@/components/ui/ScrollReveal'
 
 interface ProjectGridProps {
   projects: Project[]
@@ -14,6 +16,24 @@ interface ProjectGridProps {
 export function ProjectGrid({ projects, selectedId, onSelect }: ProjectGridProps) {
   const [categoryFilter, setCategoryFilter] = useState<ProjectCategory | 'all'>('all')
   const [techFilter, setTechFilter] = useState<string | 'all'>('all')
+
+  // Get all unique categories from projects
+  const availableCategories = useMemo(() => {
+    const categories = new Set<string>()
+    projects.forEach((project) => categories.add(project.category))
+
+    const options = [{ value: 'all', label: 'All Categories' }]
+
+    categories.forEach((cat) => {
+      const match = projectCategories.find((c) => c.value === cat)
+      options.push({
+        value: cat,
+        label: match ? match.label : cat.charAt(0).toUpperCase() + cat.slice(1),
+      })
+    })
+
+    return options
+  }, [projects])
 
   // Get all unique technologies from projects
   const availableTechs = useMemo(() => {
@@ -49,6 +69,7 @@ export function ProjectGrid({ projects, selectedId, onSelect }: ProjectGridProps
             techFilter={techFilter}
             onCategoryChange={setCategoryFilter}
             onTechChange={setTechFilter}
+            availableCategories={availableCategories}
             availableTechs={availableTechs}
           />
 
@@ -64,13 +85,13 @@ export function ProjectGrid({ projects, selectedId, onSelect }: ProjectGridProps
                 className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6"
               >
                 {filteredProjects.map((project, index) => (
-                  <ProjectCard
-                    key={project.id}
-                    project={project}
-                    isSelected={project.id === selectedId}
-                    onClick={() => onSelect(project)}
-                    delay={index * 0.05}
-                  />
+                  <ScrollReveal key={project.id} delay={index * 0.05} distance={20}>
+                    <ProjectCard
+                      project={project}
+                      isSelected={project.id === selectedId}
+                      onClick={() => onSelect(project)}
+                    />
+                  </ScrollReveal>
                 ))}
               </motion.div>
             ) : (
@@ -79,7 +100,7 @@ export function ProjectGrid({ projects, selectedId, onSelect }: ProjectGridProps
                 animate={{ opacity: 1 }}
                 className="text-center py-16"
               >
-                <p className="text-(--color-muted) text-lg mb-2">
+                <p className="text-(--color-muted-foreground) text-lg mb-2">
                   No projects match your filters
                 </p>
                 <button
@@ -99,7 +120,7 @@ export function ProjectGrid({ projects, selectedId, onSelect }: ProjectGridProps
           <motion.p
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            className="text-center text-(--color-muted) text-sm mt-6"
+            className="text-center text-(--color-muted-foreground) text-sm mt-6"
           >
             Showing {filteredProjects.length} of {projects.length} projects
           </motion.p>
