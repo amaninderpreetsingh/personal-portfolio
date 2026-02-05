@@ -2,7 +2,6 @@ import { Routes, Route, useLocation } from 'react-router-dom'
 import { AnimatePresence } from 'framer-motion'
 import { ThemeProvider } from '@/context/ThemeContext'
 import { Header, Footer } from '@/components/layout'
-import { Scene3DCanvas } from '@/components/background'
 import { HomePage, ProjectsPage } from '@/pages'
 
 function App() {
@@ -11,9 +10,6 @@ function App() {
   return (
     <ThemeProvider>
       <div className="min-h-screen bg-(--color-background) text-(--color-foreground) relative">
-        {/* Global 3D scroll-based background */}
-        <Scene3DCanvas />
-
         <Header />
 
         <main>

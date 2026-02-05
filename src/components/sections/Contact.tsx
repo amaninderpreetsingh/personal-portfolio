@@ -12,7 +12,7 @@ const iconMap = {
 
 export function Contact() {
   return (
-    <section id="contact" className="py-20 lg:py-32 bg-(--color-foreground)/5">
+    <section id="contact" className="py-20 lg:py-32">
       <Container>
         <FadeIn>
           <SectionHeading

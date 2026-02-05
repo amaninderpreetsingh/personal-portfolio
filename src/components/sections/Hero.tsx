@@ -8,9 +8,6 @@ export function Hero() {
 
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      {/* Subtle gradient overlay - works with FloatingParticles */}
-      <div className="absolute inset-0 -z-10 bg-gradient-to-b from-(--color-primary)/5 via-transparent to-(--color-accent)/5" />
-
       <Container className="pt-20">
         <div className="text-center max-w-4xl mx-auto">
           {/* Greeting */}
