@@ -58,7 +58,7 @@ export function ProjectCard({ project, isSelected, onClick }: ProjectCardProps) 
       </p>
 
       {/* Technologies */}
-      <div className="flex flex-wrap gap-1.5 mb-4">
+      <div className="flex flex-wrap gap-1.5 mb-2">
         {project.technologies.slice(0, 3).map((tech) => (
           <span
             key={tech}
@@ -70,6 +70,20 @@ export function ProjectCard({ project, isSelected, onClick }: ProjectCardProps) 
         {project.technologies.length > 3 && (
           <span className="text-xs px-2 py-0.5 rounded-full bg-(--color-foreground)/10 text-(--color-muted-foreground)">
             +{project.technologies.length - 3}
+          </span>
+        )}
+      </div>
+
+      {/* Backend & Hosting Info */}
+      <div className="flex flex-wrap gap-2 text-xs text-(--color-muted-foreground) mb-4">
+        {project.backend && project.backend.length > 0 && (
+          <span className="flex items-center gap-1">
+            <span className="font-semibold">Backend:</span> {project.backend.join(', ')}
+          </span>
+        )}
+        {project.hosting && project.hosting.length > 0 && (
+          <span className="flex items-center gap-1">
+            <span className="font-semibold">Hosted:</span> {project.hosting.join(', ')}
           </span>
         )}
       </div>

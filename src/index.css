@@ -55,14 +55,14 @@
   /* LIGHT MODE: Clean Slate Theme */
   --background: oklch(0.985 0.002 247.839);
   /* Slate-50-ish */
-  --foreground: oklch(0.141 0.005 285.823);
-  /* Slate-900 */
+  /* Slate-950 for better contrast */
+  --foreground: oklch(0.129 0.042 264.695);
 
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.141 0.005 285.823);
+  --card-foreground: oklch(0.129 0.042 264.695);
 
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.141 0.005 285.823);
+  --popover-foreground: oklch(0.129 0.042 264.695);
 
   /* Primary: Indigo-600 */
   --primary: oklch(0.546 0.245 262.88);
@@ -70,11 +70,12 @@
 
   /* Secondary: Cyan-500 */
   --secondary: oklch(0.783 0.108 233.159);
-  --secondary-foreground: oklch(0.141 0.005 285.823);
+  --secondary-foreground: oklch(0.129 0.042 264.695);
 
   /* Muted: Slate-100 */
   --muted: oklch(0.967 0.003 264.542);
-  --muted-foreground: oklch(0.552 0.014 285.938);
+  --muted-foreground: oklch(0.374 0.034 259.733);
+  /* Slate-700 */
   /* Slate-500 */
 
   /* Accent: Violet-500 */

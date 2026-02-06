@@ -7,6 +7,8 @@ export interface Project {
   longDescription?: string
   image?: string
   technologies: string[]
+  backend?: string[]
+  hosting?: string[]
   category: ProjectCategory
   githubUrl?: string
   liveUrl?: string
