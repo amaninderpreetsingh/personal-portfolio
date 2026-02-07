@@ -2,6 +2,7 @@ import { motion } from 'framer-motion'
 import { Code2, Cloud, Layout, Database, Wrench } from 'lucide-react'
 import { Container, SectionHeading } from '@/components/common'
 import { ScrollReveal } from '@/components/ui/ScrollReveal'
+import { SkillTooltip } from '@/components/ui/SkillTooltip'
 import { skillCategories } from '@/config'
 
 const iconMap = {
@@ -55,19 +56,20 @@ export function Skills() {
                   {/* Skills Grid */}
                   <div className="flex flex-wrap gap-2">
                     {category.skills.map((skill, skillIndex) => (
-                      <motion.div
-                        key={skill.name}
-                        initial={{ opacity: 0, scale: 0.8 }}
-                        whileInView={{ opacity: 1, scale: 1 }}
-                        transition={{ delay: (index * 0.1) + (skillIndex * 0.05) }}
-                        whileHover={{ scale: 1.05 }}
-                        className="relative group/badge"
-                      >
-                        <div className="absolute inset-0 bg-(--color-primary) rounded-full blur opacity-0 group-hover/badge:opacity-40 transition-opacity duration-300" />
-                        <span className="relative z-10 block px-3.5 py-1.5 text-sm font-medium rounded-full bg-(--color-background)/50 border border-white/10 text-(--color-foreground) group-hover/badge:border-(--color-primary)/50 group-hover/badge:text-(--color-primary) transition-all duration-300 backdrop-blur-sm">
-                          {skill.name}
-                        </span>
-                      </motion.div>
+                      <SkillTooltip key={skill.name} skill={skill}>
+                        <motion.div
+                          initial={{ opacity: 0, scale: 0.8 }}
+                          whileInView={{ opacity: 1, scale: 1 }}
+                          transition={{ delay: (index * 0.1) + (skillIndex * 0.05) }}
+                          whileHover={{ scale: 1.05 }}
+                          className="relative group/badge"
+                        >
+                          <div className="absolute inset-0 bg-(--color-primary) rounded-full blur opacity-0 group-hover/badge:opacity-40 transition-opacity duration-300" />
+                          <span className="relative z-10 block px-3.5 py-1.5 text-sm font-medium rounded-full bg-(--color-background)/50 border border-white/10 text-(--color-foreground) group-hover/badge:border-(--color-primary)/50 group-hover/badge:text-(--color-primary) transition-all duration-300 backdrop-blur-sm cursor-help">
+                            {skill.name}
+                          </span>
+                        </motion.div>
+                      </SkillTooltip>
                     ))}
                   </div>
                 </motion.div>

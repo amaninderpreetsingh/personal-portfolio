@@ -18,6 +18,10 @@ export interface Project {
 export interface Skill {
     name: string
     icon?: string
+    proofOfWork?: {
+        projects: string[] // Project IDs that use this skill
+        context: string // Experience description
+    }
 }
 
 export interface SkillCategory {
