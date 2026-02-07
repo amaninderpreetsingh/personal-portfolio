@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion'
 import { ExternalLink, Github, ArrowUpRight } from 'lucide-react'
 import { Project } from '@/types'
-import { cn } from '@/utils/cn'
+import { cn } from '@/lib/utils'
 import { projectCategories } from '@/config'
 
 interface ProjectCardProps {

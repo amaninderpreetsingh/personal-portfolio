@@ -2,38 +2,38 @@ import { ReactNode } from 'react'
 import { motion } from 'framer-motion'
 
 interface StaggerContainerProps {
-  children: ReactNode
-  staggerDelay?: number
-  className?: string
+    children: ReactNode
+    staggerDelay?: number
+    className?: string
 }
 
 export function StaggerContainer({
-  children,
-  staggerDelay = 0.1,
-  className,
+    children,
+    staggerDelay = 0.1,
+    className,
 }: StaggerContainerProps) {
-  return (
-    <motion.div
-      initial="hidden"
-      whileInView="visible"
-      viewport={{ once: true, margin: '-50px' }}
-      variants={{
-        hidden: { opacity: 0 },
-        visible: {
-          opacity: 1,
-          transition: {
-            staggerChildren: staggerDelay,
-          },
-        },
-      }}
-      className={className}
-    >
-      {children}
-    </motion.div>
-  )
+    return (
+        <motion.div
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true, margin: '-50px' }}
+            variants={{
+                hidden: { opacity: 0 },
+                visible: {
+                    opacity: 1,
+                    transition: {
+                        staggerChildren: staggerDelay,
+                    },
+                },
+            }}
+            className={className}
+        >
+            {children}
+        </motion.div>
+    )
 }
 
 export const staggerItem = {
-  hidden: { opacity: 0, y: 20 },
-  visible: { opacity: 1, y: 0 },
+    hidden: { opacity: 0, y: 20 },
+    visible: { opacity: 1, y: 0 },
 }

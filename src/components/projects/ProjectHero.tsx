@@ -1,8 +1,9 @@
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { ExternalLink, Github } from 'lucide-react'
-import { Container, Button } from '@/components/common'
-import { Skeleton } from '@/components/ui/skeleton'
+import { Container } from '@/components/common'
+import { Button } from '@/components/ui'
+import { Skeleton } from '@/components/ui/Skeleton'
 import { ScrollReveal } from '@/components/ui/ScrollReveal'
 import { Project } from '@/types'
 

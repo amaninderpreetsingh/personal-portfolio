@@ -12,7 +12,7 @@ const iconMap = {
   'Tools & Practices': Wrench,
 }
 
-export function SkillsSection() {
+export function Skills() {
   return (
     <section id="skills" className="py-20 lg:py-32 relative overflow-hidden">
       {/* Background glow effects */}

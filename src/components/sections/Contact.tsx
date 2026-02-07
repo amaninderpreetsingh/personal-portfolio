@@ -1,5 +1,6 @@
 import { Mail, Github, Linkedin } from 'lucide-react'
-import { Container, SectionHeading, Button } from '@/components/common'
+import { Container, SectionHeading } from '@/components/common'
+import { Button } from '@/components/ui'
 import { FadeIn } from '@/components/animations'
 import { siteConfig, socialLinks } from '@/config'
 

@@ -6,7 +6,7 @@ import { ThemeToggle } from '@/components/common'
 import { Navigation } from './Navigation'
 import { MobileMenu } from './MobileMenu'
 import { siteConfig } from '@/config'
-import { cn } from '@/utils/cn'
+import { cn } from '@/lib/utils'
 
 export function Header() {
   const [isScrolled, setIsScrolled] = useState(false)

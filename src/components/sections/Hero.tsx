@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion'
 import { ArrowDown, FileText, Github } from 'lucide-react'
-import { Container, Button } from '@/components/common'
+import { Container } from '@/components/common'
+import { Button } from '@/components/ui'
 import { siteConfig, socialLinks } from '@/config'
 
 export function Hero() {

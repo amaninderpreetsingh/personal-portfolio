@@ -1,5 +1,6 @@
 import { ExternalLink, Github } from 'lucide-react'
-import { Container, SectionHeading, Card, Button } from '@/components/common'
+import { Container, SectionHeading } from '@/components/common'
+import { Card, Button } from '@/components/ui'
 import { FadeIn } from '@/components/animations'
 import { projects } from '@/config'
 

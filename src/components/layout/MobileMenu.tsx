@@ -60,13 +60,28 @@ export function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
 
             <nav className="flex flex-col px-6 gap-2">
               {navItems.map((item) => (
-                <button
-                  key={item.href}
-                  onClick={() => handleClick(item.href, item.isRoute)}
-                  className="py-3 text-lg font-medium text-(--color-muted-foreground) hover:text-(--color-foreground) transition-colors text-left"
-                >
-                  {item.label}
-                </button>
+                <div key={item.href} className="flex flex-col">
+                  <button
+                    onClick={() => handleClick(item.href, item.isRoute)}
+                    className="py-3 text-lg font-medium text-(--color-muted-foreground) hover:text-(--color-foreground) transition-colors text-left"
+                  >
+                    {item.label}
+                  </button>
+
+                  {item.children && (
+                    <div className="flex flex-col pl-4 gap-2 border-l border-white/10 ml-2">
+                      {item.children.map((child) => (
+                        <button
+                          key={child.href}
+                          onClick={() => handleClick(child.href, child.isRoute)}
+                          className="py-2 text-base font-medium text-(--color-muted-foreground) hover:text-(--color-foreground) transition-colors text-left"
+                        >
+                          {child.label}
+                        </button>
+                      ))}
+                    </div>
+                  )}
+                </div>
               ))}
             </nav>
           </motion.div>

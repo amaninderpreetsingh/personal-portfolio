@@ -26,7 +26,7 @@ const stats = [
   },
 ]
 
-export function AboutSection() {
+export function About() {
   return (
     <section id="about" className="py-20 lg:py-32">
       <Container>

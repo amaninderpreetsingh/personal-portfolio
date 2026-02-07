@@ -33,7 +33,7 @@ export const projects: Project[] = [
     technologies: ['React', 'TypeScript', 'Vite', 'Firebase', 'Gemini AI', 'Tailwind CSS'],
     backend: ['Firebase Functions'],
     hosting: ['Firebase Hosting'],
-    liveUrl: 'https://ai-resume-builder-e687a.web.app/dashboard',
+    liveUrl: 'https://ai-resume-builder-e687a.web.app',
     category: 'web',
     featured: true,
   },
@@ -112,6 +112,7 @@ export const projects: Project[] = [
     technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
     category: 'web',
     githubUrl: 'https://github.com/amaninderpreetsingh/personal-portfolio',
+    liveUrl: 'https://personal-portfolio-c1631.web.app',
     featured: true,
   },
   {
