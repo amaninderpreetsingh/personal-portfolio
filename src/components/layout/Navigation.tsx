@@ -40,7 +40,7 @@ export function Navigation({ className }: NavigationProps) {
         return (
           <Fragment key={item.href}>
             {isProjects && (
-              <div className="h-6 w-px bg-(--color-border)" />
+              <div className="h-6 w-px bg-(--color-foreground)" />
             )}
             {item.isRoute ? (
               <NavLink
