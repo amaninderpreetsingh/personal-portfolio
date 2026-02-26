@@ -23,7 +23,6 @@ A modern, performant portfolio website built with React 18, TypeScript, and Tail
 - [Tech Stack](#tech-stack)
 - [Features](#features)
 - [Architecture](#architecture)
-- [Project Structure](#project-structure)
 - [Getting Started](#getting-started)
   - [Prerequisites](#prerequisites)
   - [Installation](#installation)
@@ -31,7 +30,6 @@ A modern, performant portfolio website built with React 18, TypeScript, and Tail
   - [Production Build](#production-build)
 - [Deployment](#deployment)
 - [Showcased Projects](#showcased-projects)
-- [Skills Coverage](#skills-coverage)
 - [License](#license)
 
 </details>
