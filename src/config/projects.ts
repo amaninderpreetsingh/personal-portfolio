@@ -1,4 +1,4 @@
-import { Project } from '@/types'
+import { Project } from "@/types";
 
 /**
  * ===========================================
@@ -26,117 +26,164 @@ export const projects: Project[] = [
   // ===== ADD YOUR NEW PROJECTS HERE =====
 
   {
-    id: 'ai-resume-builder',
-    title: 'AI Resume Builder',
-    description: 'An intelligent resume builder that uses AI to create tailored, ATS-optimized resumes for specific job applications.',
-    longDescription: 'Architected a frontend-first resume builder using AI to guarantee one-page ATS-optimized resumes. Implemented hybrid AI + validation algorithm for content fitting and auto-trimming. Features PDF generation (pdfmake), Gemini AI integration, and Firebase Auth/Firestore.',
-    technologies: ['React', 'TypeScript', 'Vite', 'Firebase', 'Gemini AI', 'Tailwind CSS'],
-    backend: ['Firebase Functions'],
-    hosting: ['Firebase Hosting'],
-    liveUrl: 'https://ai-resume-builder-e687a.web.app',
-    category: 'web',
+    id: "divit",
+    title: "Divit",
+    description:
+      "A smart bill-splitting app that uses AI to analyze receipts and fairly distribute costs among friends.",
+    longDescription:
+      "Developed a smart bill-splitting app that uses AI to analyze receipts and fairly distribute costs among friends. Integrated Gemini AI for automatic receipt analysis and item extraction. Optimized for mobile with Capacitor for iOS and Android deployment.",
+    technologies: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Capacitor",
+      "TailwindCSS",
+      "Firebase",
+      "Gemini AI",
+    ],
+    backend: ["Firebase Cloud Functions"],
+    hosting: ["Vercel", "iOS", "Android"],
+    liveUrl: "https://bill-split-omega.vercel.app",
+    category: "web",
     featured: true,
   },
   {
-    id: 'divit',
-    title: 'Divit',
-    description: 'A smart bill-splitting app that uses AI to analyze receipts and fairly distribute costs among friends.',
-    longDescription: 'Developed a smart bill-splitting app that uses AI to analyze receipts and fairly distribute costs among friends. Integrated Gemini AI for automatic receipt analysis and item extraction. Optimized for mobile with Capacitor for iOS and Android deployment.',
-    technologies: ['React', 'TypeScript', 'Vite', 'Capacitor', 'TailwindCSS', 'Firebase', 'Gemini AI'],
-    backend: ['Firebase Cloud Functions'],
-    hosting: ['Vercel', 'iOS', 'Android'],
-    liveUrl: 'https://bill-split-omega.vercel.app',
-    category: 'web',
+    id: "ai-personal-trainer",
+    title: "AI Personal Trainer",
+    description:
+      "Hands-free Personal Trainer web application using Voice Interaction.",
+    longDescription:
+      'Built a "hands-free" Personal Trainer web application where users create workout routines and perform them live. Implemented Text-to-Speech to guide the user and Speech-to-Text to listen for logged weights and reps. Designed a modern UI with Tailwind CSS and Framer Motion for animations.',
+    technologies: [
+      "React",
+      "Vite",
+      "TypeScript",
+      "Firebase",
+      "Tailwind CSS",
+      "Framer Motion",
+      "Web Speech API",
+    ],
+    backend: ["Firebase Firestore"],
+    hosting: ["Firebase Hosting"],
+    liveUrl: "https://ai-gym-trainer-nine.vercel.app",
+    category: "web",
     featured: true,
   },
-  {
-    id: 'ai-personal-trainer',
-    title: 'AI Personal Trainer',
-    description: 'Hands-free Personal Trainer web application using Voice Interaction.',
-    longDescription: 'Built a "hands-free" Personal Trainer web application where users create workout routines and perform them live. Implemented Text-to-Speech to guide the user and Speech-to-Text to listen for logged weights and reps. Designed a modern UI with Tailwind CSS and Framer Motion for animations.',
-    technologies: ['React', 'Vite', 'TypeScript', 'Firebase', 'Tailwind CSS', 'Framer Motion', 'Web Speech API'],
-    backend: ['Firebase Firestore'],
-    hosting: ['Firebase Hosting'],
-    liveUrl: 'https://ai-gym-trainer-nine.vercel.app',
-    category: 'web',
+    {
+    id: "ai-resume-builder",
+    title: "AI Resume Builder",
+    description:
+      "An intelligent resume builder that uses AI to create tailored, ATS-optimized resumes for specific job applications.",
+    longDescription:
+      "Architected a frontend-first resume builder using AI to guarantee one-page ATS-optimized resumes. Implemented hybrid AI + validation algorithm for content fitting and auto-trimming. Features PDF generation (pdfmake), Gemini AI integration, and Firebase Auth/Firestore.",
+    technologies: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Firebase",
+      "Gemini AI",
+      "Tailwind CSS",
+    ],
+    backend: ["Firebase Functions"],
+    hosting: ["Firebase Hosting"],
+    liveUrl: "https://ai-resume-builder-e687a.web.app",
+    category: "web",
     featured: true,
   },
-  {
-    id: 'guess-the-tune',
-    title: 'GuessTheTune',
-    description: 'Real-time multiplayer music trivia game leveraging the Spotify API.',
-    longDescription: 'Created a real-time multiplayer music trivia game leveraging the Spotify API. Implemented WebSocket communication for instant game state synchronization across clients. Features real-time multiplayer, Spotify integration, and room-based matchmaking.',
-    technologies: ['React', 'Node.js', 'Socket.IO', 'Spotify Web API', 'Tailwind CSS', 'Docker'],
-    backend: ['Node.js', 'Express', 'Socket.IO'],
-    hosting: ['Google Cloud Run', 'Cloudflare Pages', 'iOS', 'Android'],
-    category: 'web',
-    featured: true,
-  },
-  {
-    id: 'rent-vs-buy',
-    title: 'Rent vs Buy Calculator',
-    description: 'Interactive calculator to help users decide between renting and buying a home.',
-    longDescription: 'Built an interactive calculator to help users decide between renting and buying a home. Features dynamic input fields, real-time calculations, and responsive design.',
-    technologies: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Shadcn/UI'],
-    hosting: ['Firebase Hosting'],
-    liveUrl: 'https://rentvsbuy-d0ca5.firebaseapp.com',
-    category: 'web',
+    {
+    id: "rent-vs-buy",
+    title: "Rent vs Buy Calculator",
+    description:
+      "Interactive calculator to help users decide between renting and buying a home.",
+    longDescription:
+      "Built an interactive calculator to help users decide between renting and buying a home. Features dynamic input fields, real-time calculations, and responsive design.",
+    technologies: ["React", "TypeScript", "Vite", "Tailwind CSS", "Shadcn/UI"],
+    hosting: ["Firebase Hosting"],
+    liveUrl: "https://rentvsbuy-d0ca5.firebaseapp.com",
+    category: "web",
     featured: false,
   },
   {
-    id: 'gambit',
-    title: 'Gambit',
-    description: 'Real-time multiplayer rock, paper, scissorscard battle game server.',
-    longDescription: 'Developed a real-time multiplayer card battle game server using Colyseus. Features Rock/Paper/Scissors combat system, JWT authentication, room management, and real-time state sync. Implemented complex game logic including health systems, card dealing, and turn-based mechanics.',
-    technologies: ['Node.js', 'TypeScript', 'WebSocket', 'JWT', 'Unity'],
-    backend: ['Colyseus', 'Node.js'],
-    hosting: ['Railway/Render Ready', 'iOS', 'Android'],
-    category: 'other',
-    featured: false,
-  },
-  {
-    id: 'pokemon-iv-vision',
-    title: 'Pokemon IV Vision',
-    description: 'Computer vision application to analyze Pokemon IVs.',
-    technologies: ['React', 'TypeScript', 'Vite', 'Tailwind CSS'],
-    category: 'web',
-    featured: false,
-  },
-  {
-    id: 'portfolio-website',
-    title: 'Personal Portfolio',
+    id: "guess-the-tune",
+    title: "GuessTheTune",
     description:
-      'Modern portfolio website built with React, TypeScript, and Tailwind CSS. Features dark/light mode, scroll animations, and responsive design.',
+      "Real-time multiplayer music trivia game leveraging the Spotify API.",
     longDescription:
-      'A fully responsive portfolio website showcasing my work and skills. Built with React 18, TypeScript, and Tailwind CSS v4. Features include animated floating particles background that reacts to mouse movement, smooth page transitions with Framer Motion, a modern Bento grid layout for the about section, and full dark/light mode support with system preference detection.',
-    technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
-    category: 'web',
-    githubUrl: 'https://github.com/amaninderpreetsingh/personal-portfolio',
-    liveUrl: 'https://personal-portfolio-c1631.web.app',
+      "Created a real-time multiplayer music trivia game leveraging the Spotify API. Implemented WebSocket communication for instant game state synchronization across clients. Features real-time multiplayer, Spotify integration, and room-based matchmaking.",
+    technologies: [
+      "React",
+      "Node.js",
+      "Socket.IO",
+      "Spotify Web API",
+      "Tailwind CSS",
+      "Docker",
+    ],
+    backend: ["Node.js", "Express", "Socket.IO"],
+    hosting: ["Google Cloud Run", "Cloudflare Pages", "iOS", "Android"],
+    category: "web",
     featured: true,
   },
   {
-    id: 'self-driving-car',
-    title: 'Self-Driving Car',
+    id: "gambit",
+    title: "Gambit",
     description:
-      'UC Davis Senior Design Project. Built an autonomous vehicle using a 2D camera and custom PCB.',
+      "Real-time multiplayer rock, paper, scissorscard battle game server.",
     longDescription:
-      'Senior Design Project at UC Davis. Built an autonomous vehicle capable of following a white line track using computer vision. The system uses a custom-designed 2D camera setup and PCB for real-time image processing. Implemented blob detection algorithms combined with a proportional-integral (PI) controller to manage steering angle and motor speed, enabling smooth autonomous navigation.',
-    technologies: ['Python', 'Computer Vision', 'PCB Design', 'Embedded Systems'],
-    category: 'embedded',
+      "Developed a real-time multiplayer card battle game server using Colyseus. Features Rock/Paper/Scissors combat system, JWT authentication, room management, and real-time state sync. Implemented complex game logic including health systems, card dealing, and turn-based mechanics.",
+    technologies: ["Node.js", "TypeScript", "WebSocket", "JWT", "Unity"],
+    backend: ["Colyseus", "Node.js"],
+    hosting: ["Railway/Render Ready", "iOS", "Android"],
+    category: "other",
+    featured: false,
+  },
+  {
+    id: "pokemon-iv-vision",
+    title: "Pokemon IV Vision",
+    description: "Computer vision application to analyze Pokemon IVs.",
+    technologies: ["React", "TypeScript", "Vite", "Tailwind CSS"],
+    category: "web",
+    featured: false,
+  },
+  {
+    id: "portfolio-website",
+    title: "Personal Portfolio",
+    description:
+      "Modern portfolio website built with React, TypeScript, and Tailwind CSS. Features dark/light mode, scroll animations, and responsive design.",
+    longDescription:
+      "A fully responsive portfolio website showcasing my work and skills. Built with React 18, TypeScript, and Tailwind CSS v4. Features include animated floating particles background that reacts to mouse movement, smooth page transitions with Framer Motion, a modern Bento grid layout for the about section, and full dark/light mode support with system preference detection.",
+    technologies: ["React", "TypeScript", "Tailwind CSS", "Framer Motion"],
+    category: "web",
+    githubUrl: "https://github.com/amaninderpreetsingh/personal-portfolio",
+    liveUrl: "https://personal-portfolio-c1631.web.app",
     featured: true,
   },
   {
-    id: 'discover-ai',
-    title: 'Discover.ai',
+    id: "self-driving-car",
+    title: "Self-Driving Car",
     description:
-      'Hackathon project - ML platform for predicting molecule binding likelihood to biological targets.',
+      "UC Davis Senior Design Project. Built an autonomous vehicle using a 2D camera and custom PCB.",
     longDescription:
-      'Hackathon project that won recognition for innovation. Built a web platform where scientists can upload chemical compound data and receive machine learning-powered predictions for the likelihood of molecules binding to their biological targets. The ML model was trained on existing pharmaceutical data and hosted through Flask on Google App Engine. Frontend built with Bootstrap for a clean, accessible interface.',
-    technologies: ['Python', 'Machine Learning', 'Flask', 'Google App Engine'],
-    category: 'ml-ai',
+      "Senior Design Project at UC Davis. Built an autonomous vehicle capable of following a white line track using computer vision. The system uses a custom-designed 2D camera setup and PCB for real-time image processing. Implemented blob detection algorithms combined with a proportional-integral (PI) controller to manage steering angle and motor speed, enabling smooth autonomous navigation.",
+    technologies: [
+      "Python",
+      "Computer Vision",
+      "PCB Design",
+      "Embedded Systems",
+    ],
+    category: "embedded",
+    featured: true,
+  },
+  {
+    id: "discover-ai",
+    title: "Discover.ai",
+    description:
+      "Hackathon project - ML platform for predicting molecule binding likelihood to biological targets.",
+    longDescription:
+      "Hackathon project that won recognition for innovation. Built a web platform where scientists can upload chemical compound data and receive machine learning-powered predictions for the likelihood of molecules binding to their biological targets. The ML model was trained on existing pharmaceutical data and hosted through Flask on Google App Engine. Frontend built with Bootstrap for a clean, accessible interface.",
+    technologies: ["Python", "Machine Learning", "Flask", "Google App Engine"],
+    category: "ml-ai",
     featured: true,
   },
 
   // ===== OLDER PROJECTS BELOW =====
-]
+];
