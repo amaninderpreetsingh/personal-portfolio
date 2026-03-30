@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import { ExternalLink, Github } from 'lucide-react'
 import { Container } from '@/components/common'
 import { Button } from '@/components/ui'
-import { Skeleton } from '@/components/ui/Skeleton'
+import { Skeleton } from '@/components/ui/skeleton'
 import { ScrollReveal } from '@/components/ui/ScrollReveal'
 import { Project } from '@/types'
 
