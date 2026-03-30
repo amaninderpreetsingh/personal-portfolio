@@ -26,6 +26,29 @@ export const projects: Project[] = [
   // ===== ADD YOUR NEW PROJECTS HERE =====
 
   {
+    id: "the-nagging-partner",
+    title: "The Nagging Partner",
+    description:
+      "An app that lets you assign tasks to people and nag them with AI-persona-driven push notifications that get meaner as deadlines approach.",
+    longDescription:
+      "Built a high-converting waitlist landing page to validate demand for an app that lets users assign tasks to their partner, roommate, coworker, or kids — and nag them via AI personas (Old Grandma, Drunk Irish Guy, Military Sergeant). Features a referral system with share-to-move-up mechanics, Resend confirmation emails, scroll-triggered animations, and conversion tracking. Dark theme with neo-brutalist design influences.",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Supabase",
+      "Resend",
+      "Framer Motion",
+      "Vercel",
+    ],
+    backend: ["Supabase", "Next.js API Routes", "Upstash Redis"],
+    hosting: ["Vercel"],
+    githubUrl: "https://github.com/amaninderpreetsingh/Nagging-Partner",
+    liveUrl: "https://thenaggingpartner.com",
+    category: "web",
+    featured: true,
+  },
+  {
     id: "divit",
     title: "Divit",
     description:

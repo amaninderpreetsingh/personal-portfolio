@@ -7,7 +7,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: 'TypeScript',
         proofOfWork: {
-          projects: ['ai-resume-builder', 'divit', 'ai-personal-trainer', 'portfolio-website', 'gambit', 'rent-vs-buy', 'pokemon-iv-vision'],
+          projects: ['the-nagging-partner', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'portfolio-website', 'gambit', 'rent-vs-buy', 'pokemon-iv-vision'],
           context: 'Primary language across all roles — Amazon, Flexport, Ridgeline, and personal projects.'
         }
       },
@@ -157,7 +157,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: 'React',
         proofOfWork: {
-          projects: ['ai-resume-builder', 'divit', 'ai-personal-trainer', 'guess-the-tune', 'rent-vs-buy', 'pokemon-iv-vision', 'portfolio-website'],
+          projects: ['the-nagging-partner', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'guess-the-tune', 'rent-vs-buy', 'pokemon-iv-vision', 'portfolio-website'],
           context: 'Built interactive UIs across all roles — Amazon internal tools, Flexport credential management app, Ridgeline client-facing pages, and personal projects.'
         }
       },
@@ -171,15 +171,22 @@ export const skillCategories: SkillCategory[] = [
       {
         name: 'Tailwind CSS',
         proofOfWork: {
-          projects: ['portfolio-website', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'guess-the-tune', 'rent-vs-buy', 'pokemon-iv-vision'],
+          projects: ['the-nagging-partner', 'portfolio-website', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'guess-the-tune', 'rent-vs-buy', 'pokemon-iv-vision'],
           context: 'Rapid UI development with utility-first CSS framework.'
         }
       },
       {
         name: 'Framer Motion',
         proofOfWork: {
-          projects: ['ai-personal-trainer', 'portfolio-website'],
+          projects: ['the-nagging-partner', 'ai-personal-trainer', 'portfolio-website'],
           context: 'Smooth page transitions, scroll-triggered animations, and interactive UI effects.'
+        }
+      },
+      {
+        name: 'Next.js',
+        proofOfWork: {
+          projects: ['the-nagging-partner'],
+          context: 'Full-stack React framework with App Router, Server Components, and API routes for the waitlist landing page.'
         }
       },
       {
@@ -213,6 +220,13 @@ export const skillCategories: SkillCategory[] = [
         proofOfWork: {
           projects: ['ai-resume-builder', 'divit', 'ai-personal-trainer'],
           context: 'Auth, Firestore, Cloud Functions, and Hosting for full-stack personal projects.'
+        }
+      },
+      {
+        name: 'Supabase',
+        proofOfWork: {
+          projects: ['the-nagging-partner'],
+          context: 'Postgres database with Row Level Security for waitlist storage, referral tracking, and real-time count queries.'
         }
       },
       {
@@ -295,6 +309,13 @@ export const skillCategories: SkillCategory[] = [
           context: 'Deployed services to Cloud Run and App Engine.'
         }
       },
+      {
+        name: 'Vercel',
+        proofOfWork: {
+          projects: ['the-nagging-partner'],
+          context: 'Deployed Next.js app with edge caching, custom domain, and Vercel Analytics for conversion tracking.'
+        }
+      },
     ],
   },
   {
@@ -303,7 +324,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: 'REST APIs',
         proofOfWork: {
-          projects: ['guess-the-tune', 'divit', 'ai-resume-builder'],
+          projects: ['the-nagging-partner', 'guess-the-tune', 'divit', 'ai-resume-builder'],
           context: 'Designed and integrated APIs across all roles — Amazon automation workflows, Ridgeline domain APIs, Flexport credential systems.'
         }
       },
