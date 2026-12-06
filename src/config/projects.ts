@@ -26,6 +26,31 @@ export const projects: Project[] = [
   // ===== ADD YOUR NEW PROJECTS HERE =====
 
   {
+    id: "gta6-tips",
+    title: "GTA 6 Tips",
+    description:
+      "A self-updating GTA 6 tips site that gathers tips from Reddit, news sites, YouTube and Instagram, rewrites them with Claude into short step-by-step guides, and credits every source.",
+    longDescription:
+      "Python pipeline that collects posts, comments, articles, YouTube videos and Instagram reels about GTA 6, filters and triages candidates with Claude, and transcribes videos locally with whisper.cpp (yt-dlp + ffmpeg, with an audio fallback when captions are rate-limited). Claude turns the raw text into short original tips with step-by-step guides, deduplicates and merges them with existing tips, enriches thin tips from their source pages, and redacts story spoilers into a separate page. Every tip links back to its sources and credits the original creator, with an opt-out list and a one-command takedown flow. The React + TypeScript site is rebuilt and published to GitHub Pages after each run. Covered by 570+ Python unit tests plus Vitest and Playwright end-to-end tests.",
+    technologies: [
+      "Python",
+      "Claude API",
+      "whisper.cpp",
+      "yt-dlp",
+      "FFmpeg",
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Playwright",
+    ],
+    backend: ["Python data pipeline", "Claude API", "Local whisper.cpp transcription"],
+    hosting: ["GitHub Pages"],
+    liveUrl: "https://amaninderpreetsingh.github.io/gta6-tips/",
+    category: "ml-ai",
+    featured: true,
+  },
+  {
     id: "the-nagging-partner",
     title: "The Nagging Partner",
     description:

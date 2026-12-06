@@ -7,7 +7,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: 'TypeScript',
         proofOfWork: {
-          projects: ['the-nagging-partner', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'portfolio-website', 'gambit', 'rent-vs-buy', 'pokemon-iv-vision'],
+          projects: ['gta6-tips', 'the-nagging-partner', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'portfolio-website', 'gambit', 'rent-vs-buy', 'pokemon-iv-vision'],
           context: 'Primary language across all roles — Amazon, Flexport, Ridgeline, and personal projects.'
         }
       },
@@ -21,7 +21,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: 'Python',
         proofOfWork: {
-          projects: ['discover-ai', 'self-driving-car'],
+          projects: ['gta6-tips', 'discover-ai', 'self-driving-car'],
           context: 'Built fintech APIs and enterprise SaaS features at Ridgeline. Data engineering scripts and automation tools.'
         }
       },
@@ -157,7 +157,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: 'React',
         proofOfWork: {
-          projects: ['the-nagging-partner', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'guess-the-tune', 'rent-vs-buy', 'pokemon-iv-vision', 'portfolio-website'],
+          projects: ['gta6-tips', 'the-nagging-partner', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'guess-the-tune', 'rent-vs-buy', 'pokemon-iv-vision', 'portfolio-website'],
           context: 'Built interactive UIs across all roles — Amazon internal tools, Flexport credential management app, Ridgeline client-facing pages, and personal projects.'
         }
       },
@@ -171,7 +171,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: 'Tailwind CSS',
         proofOfWork: {
-          projects: ['the-nagging-partner', 'portfolio-website', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'guess-the-tune', 'rent-vs-buy', 'pokemon-iv-vision'],
+          projects: ['gta6-tips', 'the-nagging-partner', 'portfolio-website', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'guess-the-tune', 'rent-vs-buy', 'pokemon-iv-vision'],
           context: 'Rapid UI development with utility-first CSS framework.'
         }
       },
@@ -192,7 +192,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: 'Vite',
         proofOfWork: {
-          projects: ['ai-resume-builder', 'divit', 'ai-personal-trainer', 'rent-vs-buy', 'pokemon-iv-vision', 'portfolio-website'],
+          projects: ['gta6-tips', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'rent-vs-buy', 'pokemon-iv-vision', 'portfolio-website'],
           context: 'Primary build tool for fast development and optimized production builds.'
         }
       },
@@ -260,6 +260,13 @@ export const skillCategories: SkillCategory[] = [
         proofOfWork: {
           projects: ['ai-resume-builder', 'divit'],
           context: 'Integrated Google\'s Gemini API for intelligent resume generation and automatic receipt analysis.'
+        }
+      },
+      {
+        name: 'Claude API',
+        proofOfWork: {
+          projects: ['gta6-tips'],
+          context: 'Used Claude to triage videos, turn scraped posts, articles and transcripts into structured tips, and merge duplicates in an automated content pipeline.'
         }
       },
       {
@@ -331,7 +338,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: 'Data Engineering',
         proofOfWork: {
-          projects: [],
+          projects: ['gta6-tips'],
           context: 'Built ETL pipelines and scheduled data jobs to power analytics dashboards at Amazon.'
         }
       },
