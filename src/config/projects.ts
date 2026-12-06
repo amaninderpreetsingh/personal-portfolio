@@ -46,6 +46,7 @@ export const projects: Project[] = [
     ],
     backend: ["Python data pipeline", "Claude API", "Local whisper.cpp transcription"],
     hosting: ["GitHub Pages"],
+    githubUrl: "https://github.com/amaninderpreetsingh/gta6-tips-pipeline",
     liveUrl: "https://amaninderpreetsingh.github.io/gta6-tips/",
     category: "ml-ai",
     featured: true,
