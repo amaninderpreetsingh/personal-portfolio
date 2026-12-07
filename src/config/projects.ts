@@ -169,6 +169,8 @@ export const projects: Project[] = [
     ],
     backend: ["Node.js", "Express", "Socket.IO"],
     hosting: ["Google Cloud Run", "Cloudflare Pages", "iOS", "Android"],
+    githubUrl: "https://github.com/amaninderpreetsingh/GuessTheTune",
+    liveUrl: "https://guessthetune.pages.dev",
     category: "web",
     featured: true,
   },
