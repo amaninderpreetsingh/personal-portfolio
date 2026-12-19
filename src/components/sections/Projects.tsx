@@ -61,7 +61,7 @@ export function Projects() {
                       leftIcon={<Github className="w-4 h-4" />}
                       onClick={() => window.open(project.githubUrl, '_blank')}
                     >
-                      Code
+                      {project.githubPrivate ? 'Code (private)' : 'Code'}
                     </Button>
                   )}
                   {project.liveUrl && (

@@ -7,7 +7,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: 'TypeScript',
         proofOfWork: {
-          projects: ['family-care-check', 'gta6-tips', 'the-nagging-partner', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'portfolio-website', 'gambit', 'rent-vs-buy', 'pokemon-iv-vision'],
+          projects: ['net-gallon', 'family-care-check', 'gta6-tips', 'the-nagging-partner', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'portfolio-website', 'gambit', 'rent-vs-buy', 'pokemon-iv-vision'],
           context: 'Primary language across all roles — Amazon, Flexport, Ridgeline, and personal projects.'
         }
       },
@@ -35,7 +35,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: 'SQL',
         proofOfWork: {
-          projects: ['family-care-check'],
+          projects: ['net-gallon', 'family-care-check'],
           context: 'Wrote complex queries for data warehousing at Amazon and relational data modeling at Ridgeline.'
         }
       },
@@ -157,7 +157,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: 'React',
         proofOfWork: {
-          projects: ['family-care-check', 'gta6-tips', 'the-nagging-partner', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'guess-the-tune', 'rent-vs-buy', 'pokemon-iv-vision', 'portfolio-website'],
+          projects: ['net-gallon', 'family-care-check', 'gta6-tips', 'the-nagging-partner', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'guess-the-tune', 'rent-vs-buy', 'pokemon-iv-vision', 'portfolio-website'],
           context: 'Built interactive UIs across all roles — Amazon internal tools, Flexport credential management app, Ridgeline client-facing pages, and personal projects.'
         }
       },
@@ -192,7 +192,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: 'Vite',
         proofOfWork: {
-          projects: ['gta6-tips', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'rent-vs-buy', 'pokemon-iv-vision', 'portfolio-website'],
+          projects: ['net-gallon', 'gta6-tips', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'rent-vs-buy', 'pokemon-iv-vision', 'portfolio-website'],
           context: 'Primary build tool for fast development and optimized production builds.'
         }
       },
@@ -331,7 +331,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: 'REST APIs',
         proofOfWork: {
-          projects: ['the-nagging-partner', 'guess-the-tune', 'divit', 'ai-resume-builder'],
+          projects: ['net-gallon', 'the-nagging-partner', 'guess-the-tune', 'divit', 'ai-resume-builder'],
           context: 'Designed and integrated APIs across all roles — Amazon automation workflows, Ridgeline domain APIs, Flexport credential systems.'
         }
       },

@@ -99,7 +99,7 @@ export function ProjectCard({ project, isSelected, onClick }: ProjectCardProps) 
             className="flex items-center gap-1.5 text-xs text-(--color-muted-foreground) hover:text-(--color-primary) transition-colors"
           >
             <Github className="w-3.5 h-3.5" />
-            Code
+            {project.githubPrivate ? 'Code (private)' : 'Code'}
           </a>
         )}
         {project.liveUrl && (

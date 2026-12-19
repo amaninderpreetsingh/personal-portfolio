@@ -125,7 +125,7 @@ export function ProjectRow({ project, isSelected, onClick, delay = 0 }: ProjectR
                 className="flex items-center gap-1.5 text-xs text-(--color-muted) hover:text-(--color-primary) transition-colors"
               >
                 <Github className="w-3.5 h-3.5" />
-                Source
+                {project.githubPrivate ? 'Source (private)' : 'Source'}
               </a>
             )}
             {project.liveUrl && (

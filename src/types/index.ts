@@ -11,6 +11,7 @@ export interface Project {
     hosting?: string[]
     category: ProjectCategory
     githubUrl?: string
+    githubPrivate?: boolean // Repo is private: the link is labelled so
     liveUrl?: string
     featured: boolean
 }

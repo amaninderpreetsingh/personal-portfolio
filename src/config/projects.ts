@@ -13,6 +13,7 @@ import { Project } from "@/types";
  *   description: 'Brief description',  // 1-2 sentences about the project
  *   technologies: ['Tech1', 'Tech2'],  // List of technologies used
  *   githubUrl: 'https://github.com/...', // Optional: GitHub repo URL
+ *   githubPrivate: true,               // Optional: labels the GitHub link as private
  *   liveUrl: 'https://...',            // Optional: Live demo URL
  *   image: '/images/projects/...',     // Optional: Screenshot path
  *   featured: true,                    // true = shows prominently
@@ -24,6 +25,33 @@ import { Project } from "@/types";
 
 export const projects: Project[] = [
   // ===== ADD YOUR NEW PROJECTS HERE =====
+
+  {
+    id: "net-gallon",
+    title: "Net Gallon",
+    description:
+      "A fuel trip planner for small trucking fleets. Enter two cities to see the route, where to buy diesel, why those stops, and an estimate of what the plan saves.",
+    longDescription:
+      "Compares truck stops by what a gallon really costs: pump price, less the fuel card discount, less the state tax the truck gets credit for. The planner runs in the browser, so changing the truck, tank or card updates every number instantly, and round trips compare different roads home, including tolls and state tax owed. Cloudflare Pages Functions fetch routes and diesel prices from HERE and reuse each stretch of road for 24 hours in D1 (SQLite). A spend limit in the database is checked before every paid price lookup, and once it is reached the site keeps working from saved prices and regional averages. Covered by 180+ unit and server tests, plus Playwright end-to-end tests with axe accessibility checks.",
+    technologies: [
+      "TypeScript",
+      "React",
+      "Vite",
+      "Cloudflare Pages",
+      "Cloudflare D1",
+      "SQLite",
+      "HERE API",
+      "Vitest",
+      "Playwright",
+    ],
+    backend: ["Cloudflare Pages Functions", "Cloudflare D1"],
+    hosting: ["Cloudflare Pages"],
+    githubUrl: "https://github.com/amaninderpreetsingh/netgallon",
+    githubPrivate: true,
+    liveUrl: "https://netgallon.pages.dev",
+    category: "web",
+    featured: true,
+  },
 
   {
     id: "family-care-check",

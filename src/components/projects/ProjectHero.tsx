@@ -75,7 +75,7 @@ export function ProjectHero({ project }: ProjectHeroProps) {
                     leftIcon={<Github className="w-5 h-5" />}
                     onClick={() => window.open(project.githubUrl, '_blank')}
                   >
-                    View Code
+                    {project.githubPrivate ? 'View Code (private)' : 'View Code'}
                   </Button>
                 )}
                 {project.liveUrl && (
