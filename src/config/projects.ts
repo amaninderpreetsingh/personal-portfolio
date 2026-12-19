@@ -26,6 +26,33 @@ export const projects: Project[] = [
   // ===== ADD YOUR NEW PROJECTS HERE =====
 
   {
+    id: "family-care-check",
+    title: "Family Care Check",
+    description:
+      "A plain-English guide to California nursing homes and assisted living, built from public inspection records, fines and complaints, so families can compare homes, plan care and act when something goes wrong.",
+    longDescription:
+      "Python data pipeline that runs nightly on a schedule and gathers records from Medicare (CMS), the California Department of Public Health, the Department of Social Services and HCAI: inspection reports, citations, fines, complaints, staffing and costs. It reads state report PDFs, matches licenses across agencies, geocodes addresses and builds 26,000+ facility pages plus town and city pages for every California place. A draft quality score explains each home's record, and visitors can search by town or ZIP, compare homes side by side, build a care plan from a few questions, and match a hospital discharge list. The Astro + React site runs on Cloudflare Workers with D1 (SQLite), R2 and a Durable Object rate limiter, and publishes changes under a daily write budget. Covered by 200+ Python tests, Vitest unit tests and Playwright end-to-end tests with axe accessibility checks.",
+    technologies: [
+      "TypeScript",
+      "Astro",
+      "React",
+      "Python",
+      "SQLite",
+      "Cloudflare Workers",
+      "Cloudflare D1",
+      "MapLibre",
+      "Vitest",
+      "Playwright",
+    ],
+    backend: ["Python ETL pipeline", "Cloudflare D1 + R2", "Durable Objects"],
+    hosting: ["Cloudflare Workers"],
+    githubUrl: "https://github.com/amaninderpreetsingh/family-care-check",
+    liveUrl: "https://www.familycarecheck.workers.dev",
+    category: "web",
+    featured: true,
+  },
+
+  {
     id: "gta6-tips",
     title: "GTA 6 Tips",
     description:

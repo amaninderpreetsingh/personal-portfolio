@@ -7,7 +7,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: 'TypeScript',
         proofOfWork: {
-          projects: ['gta6-tips', 'the-nagging-partner', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'portfolio-website', 'gambit', 'rent-vs-buy', 'pokemon-iv-vision'],
+          projects: ['family-care-check', 'gta6-tips', 'the-nagging-partner', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'portfolio-website', 'gambit', 'rent-vs-buy', 'pokemon-iv-vision'],
           context: 'Primary language across all roles — Amazon, Flexport, Ridgeline, and personal projects.'
         }
       },
@@ -21,7 +21,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: 'Python',
         proofOfWork: {
-          projects: ['gta6-tips', 'discover-ai', 'self-driving-car'],
+          projects: ['family-care-check', 'gta6-tips', 'discover-ai', 'self-driving-car'],
           context: 'Built fintech APIs and enterprise SaaS features at Ridgeline. Data engineering scripts and automation tools.'
         }
       },
@@ -35,7 +35,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: 'SQL',
         proofOfWork: {
-          projects: [],
+          projects: ['family-care-check'],
           context: 'Wrote complex queries for data warehousing at Amazon and relational data modeling at Ridgeline.'
         }
       },
@@ -157,7 +157,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: 'React',
         proofOfWork: {
-          projects: ['gta6-tips', 'the-nagging-partner', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'guess-the-tune', 'rent-vs-buy', 'pokemon-iv-vision', 'portfolio-website'],
+          projects: ['family-care-check', 'gta6-tips', 'the-nagging-partner', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'guess-the-tune', 'rent-vs-buy', 'pokemon-iv-vision', 'portfolio-website'],
           context: 'Built interactive UIs across all roles — Amazon internal tools, Flexport credential management app, Ridgeline client-facing pages, and personal projects.'
         }
       },
@@ -338,7 +338,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: 'Data Engineering',
         proofOfWork: {
-          projects: ['gta6-tips'],
+          projects: ['family-care-check', 'gta6-tips'],
           context: 'Built ETL pipelines and scheduled data jobs to power analytics dashboards at Amazon.'
         }
       },
