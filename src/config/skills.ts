@@ -7,7 +7,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: 'TypeScript',
         proofOfWork: {
-          projects: ['net-gallon', 'family-care-check', 'gta6-tips', 'the-nagging-partner', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'portfolio-website', 'gambit', 'rent-vs-buy', 'pokemon-iv-vision'],
+          projects: ['invoices', 'net-gallon', 'family-care-check', 'gta6-tips', 'the-nagging-partner', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'portfolio-website', 'gambit', 'rent-vs-buy', 'pokemon-iv-vision'],
           context: 'Primary language across all roles — Amazon, Flexport, Ridgeline, and personal projects.'
         }
       },
@@ -157,7 +157,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: 'React',
         proofOfWork: {
-          projects: ['net-gallon', 'family-care-check', 'gta6-tips', 'the-nagging-partner', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'guess-the-tune', 'rent-vs-buy', 'pokemon-iv-vision', 'portfolio-website'],
+          projects: ['invoices', 'net-gallon', 'family-care-check', 'gta6-tips', 'the-nagging-partner', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'guess-the-tune', 'rent-vs-buy', 'pokemon-iv-vision', 'portfolio-website'],
           context: 'Built interactive UIs across all roles — Amazon internal tools, Flexport credential management app, Ridgeline client-facing pages, and personal projects.'
         }
       },
@@ -192,7 +192,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: 'Vite',
         proofOfWork: {
-          projects: ['net-gallon', 'gta6-tips', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'rent-vs-buy', 'pokemon-iv-vision', 'portfolio-website'],
+          projects: ['invoices', 'net-gallon', 'gta6-tips', 'ai-resume-builder', 'divit', 'ai-personal-trainer', 'rent-vs-buy', 'pokemon-iv-vision', 'portfolio-website'],
           context: 'Primary build tool for fast development and optimized production builds.'
         }
       },
@@ -218,7 +218,7 @@ export const skillCategories: SkillCategory[] = [
       {
         name: 'Firebase',
         proofOfWork: {
-          projects: ['ai-resume-builder', 'divit', 'ai-personal-trainer'],
+          projects: ['invoices', 'ai-resume-builder', 'divit', 'ai-personal-trainer'],
           context: 'Auth, Firestore, Cloud Functions, and Hosting for full-stack personal projects.'
         }
       },

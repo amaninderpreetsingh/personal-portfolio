@@ -27,6 +27,28 @@ export const projects: Project[] = [
   // ===== ADD YOUR NEW PROJECTS HERE =====
 
   {
+    id: "invoices",
+    title: "Invoices",
+    description:
+      "A fast invoice maker for a small truck-parts business that remembers every customer, address and part number, so the next invoice fills itself in as you type and prints exactly like the shop's paper invoice.",
+    longDescription:
+      "React + TypeScript app on Firebase with Google and email sign-in. Every saved invoice updates a per-user autofill list of customers, bill-to and ship-to addresses and part numbers; typing shows an accessible keyboard-driven dropdown that fills the name, addresses, item and description, while prices are always typed by hand with the last price shown only as a hint. Invoices save in a single Firestore transaction that blocks duplicate invoice numbers, renumbers safely and keeps the next number in step; all money math runs in integer cents. A print view reproduces the business's existing invoice layout for Save as PDF, and the list supports search, reprint and duplicate. Security rules keep each account's data private. Covered by 216 Vitest unit tests and 27 Firestore rules tests on the emulator.",
+    technologies: [
+      "TypeScript",
+      "React",
+      "Vite",
+      "Firebase Auth",
+      "Cloud Firestore",
+      "Vitest",
+    ],
+    backend: ["Cloud Firestore", "Firebase Auth", "Firestore security rules"],
+    hosting: ["Firebase Hosting"],
+    liveUrl: "https://invoices-nb-26.web.app",
+    category: "web",
+    featured: true,
+  },
+
+  {
     id: "net-gallon",
     title: "Net Gallon",
     description:

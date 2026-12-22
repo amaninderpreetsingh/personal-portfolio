@@ -198,10 +198,11 @@ The Firebase project ID is `personal-portfolio-c1631`. SPA routing is handled by
 
 ## Showcased Projects
 
-The portfolio features 10 projects spanning web development, AI/ML, and embedded systems.
+The portfolio features 11 projects spanning web development, AI/ML, and embedded systems.
 
 | Project               | Category | Tech Stack                                                 | Live Demo                                                              |
 |-----------------------|----------|------------------------------------------------------------|------------------------------------------------------------------------|
+| Invoices              | Web      | React, TypeScript, Vite, Firebase Auth, Firestore          | [View](https://invoices-nb-26.web.app)                                 |
 | Divit                 | Web      | React, TypeScript, Capacitor, Firebase, Gemini AI          | [View](https://bill-split-omega.vercel.app)                            |
 | AI Personal Trainer   | Web      | React, TypeScript, Firebase, Web Speech API, Framer Motion | [View](https://ai-gym-trainer-nine.vercel.app)                         |
 | AI Resume Builder     | Web      | React, TypeScript, Firebase, Gemini AI, Tailwind CSS       | [View](https://ai-resume-builder-e687a.web.app)                       |
